@@ -1,0 +1,17 @@
+{
+  "status": "provisional",
+  "entries": [
+    {"jp": "ネプテューヌ", "zh": "涅普迪努", "category": "character"},
+    {"jp": "ノワール", "zh": "诺瓦露", "category": "character"},
+    {"jp": "ブラン", "zh": "布兰", "category": "character"},
+    {"jp": "ベール", "zh": "贝露", "category": "character"},
+    {"jp": "コンパ", "zh": "空帕", "category": "character"},
+    {"jp": "アイエフ", "zh": "艾伊芙", "category": "character"},
+    {"jp": "パープルハート", "zh": "紫色之心", "category": "transformed persona"},
+    {"jp": "ブラックハート", "zh": "黑色之心", "category": "transformed persona"},
+    {"jp": "ホワイトハート", "zh": "白色之心", "category": "transformed persona"},
+    {"jp": "グリーンハート", "zh": "绿色之心", "category": "transformed persona"},
+    {"jp": "ゲイムギョウ界", "zh": "游戏业界", "category": "setting"},
+    {"jp": "女神化", "zh": "女神化", "category": "mechanic"}
+  ]
+}
